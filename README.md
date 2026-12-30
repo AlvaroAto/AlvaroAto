@@ -24,6 +24,10 @@
   **ES:** Proyecto web educativo para explorar y filtrar personajes consumiendo la API pública de Rick and Morty.  
   **EN:** Educational web project to browse and filter characters using the public Rick and Morty API.
 
+- **🚀 [SquadronDock](https://github.com/AlvaroAto/SquadronDock)**  
+  **ES:** Aplicación web y Android 100 % offline, bilingüe y sin ánimo de lucro para gestionar colecciones de miniaturas, diseñar escuadrones (compatible con 1.ª Ed. y 2.ª Ed. AMG) y llevar el control de partidas en mesa.  
+  **EN:** Non-commercial, bilingual, 100% offline web and Android app to manage miniature collections, build tabletop starfighter squadrons (1st Ed. & 2nd Ed. AMG compatible), and track matches.
+
 ---
 
 ### Contacto · Contact
